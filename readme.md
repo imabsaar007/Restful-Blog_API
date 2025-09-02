@@ -1,8 +1,4 @@
-Perfect ✅ A good `README.md` makes your project look professional and easy for anyone (like your internship reviewers) to set up and test.
 
-Here’s a polished `README.md` for your **Blog API Project** (Auth + Posts CRUD):
-
----
 
 # 📖 Blog API
 
